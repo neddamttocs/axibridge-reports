@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261120-211106-mjtc",
+      "title": "Xairknight",
+      "commanders": [
+        "Xairknight"
+      ],
+      "guild": {
+        "id": "BDD83AC9-C346-431E-982A-728548ED5A5D",
+        "name": "Blissful Epidemic",
+        "tag": "Blis"
+      },
+      "dateStart": "2026-11-21T02:11:06.000Z",
+      "dateEnd": "2026-11-21T02:47:19.276Z",
+      "dateLabel": "11/20/2026, 9:11:06 PM - 11/20/2026, 9:47:19 PM",
+      "url": "https://neddamttocs.github.io/axibridge-reports/?report=20261120-211106-mjtc",
+      "publishedBy": "neddamttocs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 23,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 34
+      }
+    },
+    {
       "id": "20261114-210722-xs0b",
       "title": "Xairknightx",
       "commanders": [

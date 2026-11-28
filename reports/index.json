@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261127-211658-nydg",
+      "title": "Kodiak Whitemantle",
+      "commanders": [
+        "Kodiak Whitemantle"
+      ],
+      "guild": {
+        "id": "BDD83AC9-C346-431E-982A-728548ED5A5D",
+        "name": "Blissful Epidemic",
+        "tag": "Blis"
+      },
+      "dateStart": "2026-11-28T02:16:58.000Z",
+      "dateEnd": "2026-11-28T03:46:15.857Z",
+      "dateLabel": "11/27/2026, 9:16:58 PM - 11/27/2026, 10:46:15 PM",
+      "url": "https://neddamttocs.github.io/axibridge-reports/?report=20261127-211658-nydg",
+      "publishedBy": "neddamttocs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 18,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261127-211658-r6aq",
       "title": "Kodiak Whitemantle",
       "commanders": [

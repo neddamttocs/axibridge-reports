@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-211826-3qqo",
+      "title": "Xairknightx",
+      "commanders": [
+        "Xairknightx"
+      ],
+      "guild": {
+        "id": "BDD83AC9-C346-431E-982A-728548ED5A5D",
+        "name": "Blissful Epidemic",
+        "tag": "Blis"
+      },
+      "dateStart": "2026-11-29T02:18:26.000Z",
+      "dateEnd": "2026-11-29T03:06:33.772Z",
+      "dateLabel": "11/28/2026, 9:18:26 PM - 11/28/2026, 10:06:33 PM",
+      "url": "https://neddamttocs.github.io/axibridge-reports/?report=20261128-211826-3qqo",
+      "publishedBy": "neddamttocs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 42
+      }
+    },
+    {
       "id": "20261127-211658-nydg",
       "title": "Kodiak Whitemantle",
       "commanders": [

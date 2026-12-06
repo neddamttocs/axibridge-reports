@@ -5,9 +5,38 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.34.0"
   },
   "entries": [
+    {
+      "id": "20261205-215744-856h",
+      "title": "Xairknight",
+      "commanders": [
+        "Xairknight"
+      ],
+      "guild": {
+        "id": "BDD83AC9-C346-431E-982A-728548ED5A5D",
+        "name": "Blissful Epidemic",
+        "tag": "Blis"
+      },
+      "dateStart": "2026-12-06T02:57:44.000Z",
+      "dateEnd": "2026-12-06T03:24:05.011Z",
+      "dateLabel": "12/5/2026, 9:57:44 PM - 12/5/2026, 10:24:05 PM",
+      "url": "https://neddamttocs.github.io/axibridge-reports/?report=20261205-215744-856h",
+      "publishedBy": "neddamttocs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 12,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 29
+      }
+    },
     {
       "id": "20261202-213029-z4rp",
       "title": "Unknown Commander",
